@@ -1,0 +1,83 @@
+
+    /* Body setup */
+    body {
+        margin: 0;
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-color: #0f172a;
+        font-family: Arial, sans-serif;
+    }
+
+    /* Chat container */
+    #chatContainer {
+        width: 360px;
+        height: 500px;
+        background-color: #1e293b;
+        border-radius: 12px;
+        display: flex;
+        flex-direction: column;
+        overflow: hidden;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    }
+
+    /* Chat log area */
+    #chatlog {
+        flex: 1;
+        padding: 15px;
+        display: flex;
+        flex-direction: column;
+        gap: 6px;
+        overflow-y: auto;
+    }
+
+    /* Messages */
+    #chatlog p {
+        background-color: #38bdf8;
+        color: #fff;
+        padding: 8px 12px;
+        border-radius: 12px;
+        font-size: 14px;
+        max-width: 70%;
+        word-wrap: break-word;
+    }
+
+    #chatlog p:nth-child(even) {
+        background-color: #0ea5e9;
+        align-self: flex-end;
+        margin-left: auto;
+    }
+
+    /* Input area pinned at bottom */
+    #inputArea {
+        display: flex;
+        padding: 10px;
+        background-color: #111827;
+        gap: 8px;
+    }
+
+    #chatbox {
+        flex: 1;
+        padding: 10px;
+        font-size: 14px;
+        border-radius: 8px;
+        border: none;
+        outline: none;
+    }
+
+    #sendbutton {
+        padding: 10px 16px;
+        font-size: 14px;
+        border-radius: 8px;
+        border: none;
+        background-color: #38bdf8;
+        color: #fff;
+        cursor: pointer;
+        transition: background 0.3s;
+    }
+
+    #sendbutton:hover {
+        background-color: #0ea5e9;
+    }
+
